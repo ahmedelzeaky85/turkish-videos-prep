@@ -1,0 +1,96 @@
+{
+ "level": "p",
+ "day": 4,
+ "count": 11,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "prep04-line001.mp3",
+   "sentence_id": "tr-prep04-s01",
+   "tr": "kız",
+   "ar": "بنت. فيها حرف I من غير نقطة",
+   "bytes": 6720
+  },
+  {
+   "line": 2,
+   "file": "prep04-line002.mp3",
+   "sentence_id": "tr-prep04-s02",
+   "tr": "kış",
+   "ar": "شتا. فيها حرف İ بنقطة",
+   "bytes": 7680
+  },
+  {
+   "line": 3,
+   "file": "prep04-line003.mp3",
+   "sentence_id": "tr-prep04-s03",
+   "tr": "dağ",
+   "ar": "جبل. الحرف Ğ بيمد الألف",
+   "bytes": 8256
+  },
+  {
+   "line": 4,
+   "file": "prep04-line004.mp3",
+   "sentence_id": "tr-prep04-s04",
+   "tr": "soğuk",
+   "ar": "بارد. الحرف Ğ مش بيتنطق",
+   "bytes": 8448
+  },
+  {
+   "line": 5,
+   "file": "prep04-line005.mp3",
+   "sentence_id": "tr-prep04-s05",
+   "tr": "çay",
+   "ar": "شاي. الحرف Ç بينطق تش",
+   "bytes": 7296
+  },
+  {
+   "line": 6,
+   "file": "prep04-line006.mp3",
+   "sentence_id": "tr-prep04-s06",
+   "tr": "şehir",
+   "ar": "مدينة. الحرف Ş بينطق ش",
+   "bytes": 9792
+  },
+  {
+   "line": 7,
+   "file": "prep04-line007.mp3",
+   "sentence_id": "tr-prep04-s07",
+   "tr": "cam",
+   "ar": "إزاز. الحرف C بينطق ج",
+   "bytes": 6528
+  },
+  {
+   "line": 8,
+   "file": "prep04-line008.mp3",
+   "sentence_id": "tr-prep04-s08",
+   "tr": "göz",
+   "ar": "عين. الحرف Ö بشفايف مدورة",
+   "bytes": 8448
+  },
+  {
+   "line": 9,
+   "file": "prep04-line009.mp3",
+   "sentence_id": "tr-prep04-s09",
+   "tr": "üç",
+   "ar": "تلاتة. الحرف Ü بشفايف مدورة",
+   "bytes": 7872
+  },
+  {
+   "line": 10,
+   "file": "prep04-line010.mp3",
+   "sentence_id": "tr-prep04-s10",
+   "tr": "ev, evler",
+   "ar": "بيت وبيوت. الجمع بيتبع حروف الكلمة",
+   "bytes": 14976
+  },
+  {
+   "line": 11,
+   "file": "prep04-line011.mp3",
+   "sentence_id": "tr-prep04-s11",
+   "tr": "kitap, kitaplar",
+   "ar": "كتاب وكتب. الجمع بيتبع حروف الكلمة",
+   "bytes": 17280
+  }
+ ]
+}

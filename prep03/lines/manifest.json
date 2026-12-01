@@ -1,0 +1,104 @@
+{
+ "level": "p",
+ "day": 3,
+ "count": 12,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "prep03-line001.mp3",
+   "sentence_id": "tr-prep03-s01",
+   "tr": "O o : Okul",
+   "ar": "حرف O زي كلمة مدرسة",
+   "bytes": 7488
+  },
+  {
+   "line": 2,
+   "file": "prep03-line002.mp3",
+   "sentence_id": "tr-prep03-s02",
+   "tr": "Ö ö : Öğrenci",
+   "ar": "حرف Ö زي كلمة طالب. وده زي الأو الألمانية بشفايف مدورة",
+   "bytes": 9600
+  },
+  {
+   "line": 3,
+   "file": "prep03-line003.mp3",
+   "sentence_id": "tr-prep03-s03",
+   "tr": "P p : Para",
+   "ar": "حرف P زي كلمة فلوس",
+   "bytes": 7296
+  },
+  {
+   "line": 4,
+   "file": "prep03-line004.mp3",
+   "sentence_id": "tr-prep03-s04",
+   "tr": "R r : Renk",
+   "ar": "حرف R زي كلمة لون",
+   "bytes": 9216
+  },
+  {
+   "line": 5,
+   "file": "prep03-line005.mp3",
+   "sentence_id": "tr-prep03-s05",
+   "tr": "S s : Su",
+   "ar": "حرف S زي كلمة مياه",
+   "bytes": 8448
+  },
+  {
+   "line": 6,
+   "file": "prep03-line006.mp3",
+   "sentence_id": "tr-prep03-s06",
+   "tr": "Ş ş : Şeker",
+   "ar": "حرف Ş زي كلمة سكر. وبينطق ش",
+   "bytes": 8448
+  },
+  {
+   "line": 7,
+   "file": "prep03-line007.mp3",
+   "sentence_id": "tr-prep03-s07",
+   "tr": "T t : Tuz",
+   "ar": "حرف T زي كلمة ملح",
+   "bytes": 8064
+  },
+  {
+   "line": 8,
+   "file": "prep03-line008.mp3",
+   "sentence_id": "tr-prep03-s08",
+   "tr": "U u : Uçak",
+   "ar": "حرف U زي كلمة طيارة",
+   "bytes": 8448
+  },
+  {
+   "line": 9,
+   "file": "prep03-line009.mp3",
+   "sentence_id": "tr-prep03-s09",
+   "tr": "Ü ü : Üzüm",
+   "ar": "حرف Ü زي كلمة عنب. وده زي الإي بشفايف مدورة",
+   "bytes": 7488
+  },
+  {
+   "line": 10,
+   "file": "prep03-line010.mp3",
+   "sentence_id": "tr-prep03-s10",
+   "tr": "V v : Vapur",
+   "ar": "حرف V زي كلمة مركب",
+   "bytes": 8640
+  },
+  {
+   "line": 11,
+   "file": "prep03-line011.mp3",
+   "sentence_id": "tr-prep03-s11",
+   "tr": "Y y : Yol",
+   "ar": "حرف Y زي كلمة طريق",
+   "bytes": 6336
+  },
+  {
+   "line": 12,
+   "file": "prep03-line012.mp3",
+   "sentence_id": "tr-prep03-s12",
+   "tr": "Z z : Zil",
+   "ar": "حرف Z زي كلمة جرس",
+   "bytes": 8448
+  }
+ ]
+}

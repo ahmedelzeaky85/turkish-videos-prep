@@ -1,0 +1,104 @@
+{
+ "level": "p",
+ "day": 8,
+ "count": 12,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "prep08-line001.mp3",
+   "sentence_id": "tr-prep08-s01",
+   "tr": "Merhaba",
+   "ar": "مرحباً",
+   "bytes": 8064
+  },
+  {
+   "line": 2,
+   "file": "prep08-line002.mp3",
+   "sentence_id": "tr-prep08-s02",
+   "tr": "Günaydın",
+   "ar": "صباح الخير",
+   "bytes": 9600
+  },
+  {
+   "line": 3,
+   "file": "prep08-line003.mp3",
+   "sentence_id": "tr-prep08-s03",
+   "tr": "İyi günler",
+   "ar": "نهارك سعيد",
+   "bytes": 9216
+  },
+  {
+   "line": 4,
+   "file": "prep08-line004.mp3",
+   "sentence_id": "tr-prep08-s04",
+   "tr": "İyi akşamlar",
+   "ar": "مساء الخير",
+   "bytes": 9792
+  },
+  {
+   "line": 5,
+   "file": "prep08-line005.mp3",
+   "sentence_id": "tr-prep08-s05",
+   "tr": "Hoşça kal",
+   "ar": "مع السلامة",
+   "bytes": 9408
+  },
+  {
+   "line": 6,
+   "file": "prep08-line006.mp3",
+   "sentence_id": "tr-prep08-s06",
+   "tr": "Teşekkürler",
+   "ar": "شكراً",
+   "bytes": 10176
+  },
+  {
+   "line": 7,
+   "file": "prep08-line007.mp3",
+   "sentence_id": "tr-prep08-s07",
+   "tr": "Lütfen",
+   "ar": "من فضلك",
+   "bytes": 6720
+  },
+  {
+   "line": 8,
+   "file": "prep08-line008.mp3",
+   "sentence_id": "tr-prep08-s08",
+   "tr": "Evet",
+   "ar": "أيوه",
+   "bytes": 7104
+  },
+  {
+   "line": 9,
+   "file": "prep08-line009.mp3",
+   "sentence_id": "tr-prep08-s09",
+   "tr": "Hayır",
+   "ar": "لا",
+   "bytes": 8640
+  },
+  {
+   "line": 10,
+   "file": "prep08-line010.mp3",
+   "sentence_id": "tr-prep08-s10",
+   "tr": "Affedersiniz",
+   "ar": "آسف أو عن إذنك",
+   "bytes": 10944
+  },
+  {
+   "line": 11,
+   "file": "prep08-line011.mp3",
+   "sentence_id": "tr-prep08-s11",
+   "tr": "Nasılsın?",
+   "ar": "عامل إيه؟",
+   "bytes": 9216
+  },
+  {
+   "line": 12,
+   "file": "prep08-line012.mp3",
+   "sentence_id": "tr-prep08-s12",
+   "tr": "İyiyim, teşekkürler",
+   "ar": "كويس شكراً",
+   "bytes": 13632
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "level": "p",
+ "day": 6,
+ "count": 12,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "prep06-line001.mp3",
+   "sentence_id": "tr-prep06-s01",
+   "tr": "on üç",
+   "ar": "تلاتاشر",
+   "bytes": 9792
+  },
+  {
+   "line": 2,
+   "file": "prep06-line002.mp3",
+   "sentence_id": "tr-prep06-s02",
+   "tr": "on dört",
+   "ar": "أربعتاشر",
+   "bytes": 8256
+  },
+  {
+   "line": 3,
+   "file": "prep06-line003.mp3",
+   "sentence_id": "tr-prep06-s03",
+   "tr": "on beş",
+   "ar": "خمستاشر",
+   "bytes": 8832
+  },
+  {
+   "line": 4,
+   "file": "prep06-line004.mp3",
+   "sentence_id": "tr-prep06-s04",
+   "tr": "yirmi",
+   "ar": "عشرين",
+   "bytes": 8064
+  },
+  {
+   "line": 5,
+   "file": "prep06-line005.mp3",
+   "sentence_id": "tr-prep06-s05",
+   "tr": "otuz",
+   "ar": "تلاتين",
+   "bytes": 8448
+  },
+  {
+   "line": 6,
+   "file": "prep06-line006.mp3",
+   "sentence_id": "tr-prep06-s06",
+   "tr": "kırk",
+   "ar": "أربعين",
+   "bytes": 8256
+  },
+  {
+   "line": 7,
+   "file": "prep06-line007.mp3",
+   "sentence_id": "tr-prep06-s07",
+   "tr": "elli",
+   "ar": "خمسين",
+   "bytes": 7488
+  },
+  {
+   "line": 8,
+   "file": "prep06-line008.mp3",
+   "sentence_id": "tr-prep06-s08",
+   "tr": "altmış",
+   "ar": "ستين",
+   "bytes": 10176
+  },
+  {
+   "line": 9,
+   "file": "prep06-line009.mp3",
+   "sentence_id": "tr-prep06-s09",
+   "tr": "yetmiş",
+   "ar": "سبعين",
+   "bytes": 10368
+  },
+  {
+   "line": 10,
+   "file": "prep06-line010.mp3",
+   "sentence_id": "tr-prep06-s10",
+   "tr": "seksen",
+   "ar": "تمانين",
+   "bytes": 8640
+  },
+  {
+   "line": 11,
+   "file": "prep06-line011.mp3",
+   "sentence_id": "tr-prep06-s11",
+   "tr": "doksan",
+   "ar": "تسعين",
+   "bytes": 9216
+  },
+  {
+   "line": 12,
+   "file": "prep06-line012.mp3",
+   "sentence_id": "tr-prep06-s12",
+   "tr": "yüz",
+   "ar": "مية",
+   "bytes": 8256
+  }
+ ]
+}

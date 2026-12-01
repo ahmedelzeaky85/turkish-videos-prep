@@ -1,0 +1,80 @@
+{
+ "level": "p",
+ "day": 1,
+ "count": 9,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "prep01-line001.mp3",
+   "sentence_id": "tr-prep01-s01",
+   "tr": "A a : Anne",
+   "ar": "حرف A زي كلمة أم",
+   "bytes": 10560
+  },
+  {
+   "line": 2,
+   "file": "prep01-line002.mp3",
+   "sentence_id": "tr-prep01-s02",
+   "tr": "B b : Balık",
+   "ar": "حرف B زي كلمة سمكة",
+   "bytes": 8064
+  },
+  {
+   "line": 3,
+   "file": "prep01-line003.mp3",
+   "sentence_id": "tr-prep01-s03",
+   "tr": "C c : Cam",
+   "ar": "حرف C زي كلمة إزاز. وبينطق زي حرف الجيم في جمل",
+   "bytes": 7104
+  },
+  {
+   "line": 4,
+   "file": "prep01-line004.mp3",
+   "sentence_id": "tr-prep01-s04",
+   "tr": "Ç ç : Çay",
+   "ar": "حرف Ç زي كلمة شاي. وبينطق تش",
+   "bytes": 7104
+  },
+  {
+   "line": 5,
+   "file": "prep01-line005.mp3",
+   "sentence_id": "tr-prep01-s05",
+   "tr": "D d : Deniz",
+   "ar": "حرف D زي كلمة بحر",
+   "bytes": 9600
+  },
+  {
+   "line": 6,
+   "file": "prep01-line006.mp3",
+   "sentence_id": "tr-prep01-s06",
+   "tr": "E e : Elma",
+   "ar": "حرف E زي كلمة تفاحة",
+   "bytes": 8832
+  },
+  {
+   "line": 7,
+   "file": "prep01-line007.mp3",
+   "sentence_id": "tr-prep01-s07",
+   "tr": "F f : Fil",
+   "ar": "حرف F زي كلمة فيل",
+   "bytes": 7488
+  },
+  {
+   "line": 8,
+   "file": "prep01-line008.mp3",
+   "sentence_id": "tr-prep01-s08",
+   "tr": "G g : Gül",
+   "ar": "حرف G زي كلمة وردة",
+   "bytes": 8064
+  },
+  {
+   "line": 9,
+   "file": "prep01-line009.mp3",
+   "sentence_id": "tr-prep01-s09",
+   "tr": "Ğ ğ : Dağ",
+   "ar": "حرف Ğ زي كلمة جبل. وده الجي الناعمة، بتمد الحرف اللي قبلها",
+   "bytes": 8064
+  }
+ ]
+}

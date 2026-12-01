@@ -1,0 +1,112 @@
+{
+ "level": "p",
+ "day": 7,
+ "count": 13,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "prep07-line001.mp3",
+   "sentence_id": "tr-prep07-s01",
+   "tr": "kırmızı",
+   "ar": "أحمر",
+   "bytes": 9792
+  },
+  {
+   "line": 2,
+   "file": "prep07-line002.mp3",
+   "sentence_id": "tr-prep07-s02",
+   "tr": "mavi",
+   "ar": "أزرق",
+   "bytes": 9024
+  },
+  {
+   "line": 3,
+   "file": "prep07-line003.mp3",
+   "sentence_id": "tr-prep07-s03",
+   "tr": "yeşil",
+   "ar": "أخضر",
+   "bytes": 9600
+  },
+  {
+   "line": 4,
+   "file": "prep07-line004.mp3",
+   "sentence_id": "tr-prep07-s04",
+   "tr": "sarı",
+   "ar": "أصفر",
+   "bytes": 7296
+  },
+  {
+   "line": 5,
+   "file": "prep07-line005.mp3",
+   "sentence_id": "tr-prep07-s05",
+   "tr": "siyah",
+   "ar": "أسود",
+   "bytes": 8256
+  },
+  {
+   "line": 6,
+   "file": "prep07-line006.mp3",
+   "sentence_id": "tr-prep07-s06",
+   "tr": "beyaz",
+   "ar": "أبيض",
+   "bytes": 8832
+  },
+  {
+   "line": 7,
+   "file": "prep07-line007.mp3",
+   "sentence_id": "tr-prep07-s07",
+   "tr": "Pazartesi",
+   "ar": "الإثنين",
+   "bytes": 10176
+  },
+  {
+   "line": 8,
+   "file": "prep07-line008.mp3",
+   "sentence_id": "tr-prep07-s08",
+   "tr": "Salı",
+   "ar": "التلات",
+   "bytes": 8064
+  },
+  {
+   "line": 9,
+   "file": "prep07-line009.mp3",
+   "sentence_id": "tr-prep07-s09",
+   "tr": "Çarşamba",
+   "ar": "الأربع",
+   "bytes": 9024
+  },
+  {
+   "line": 10,
+   "file": "prep07-line010.mp3",
+   "sentence_id": "tr-prep07-s10",
+   "tr": "Perşembe",
+   "ar": "الخميس",
+   "bytes": 9600
+  },
+  {
+   "line": 11,
+   "file": "prep07-line011.mp3",
+   "sentence_id": "tr-prep07-s11",
+   "tr": "Cuma",
+   "ar": "الجمعة",
+   "bytes": 8256
+  },
+  {
+   "line": 12,
+   "file": "prep07-line012.mp3",
+   "sentence_id": "tr-prep07-s12",
+   "tr": "Cumartesi",
+   "ar": "السبت",
+   "bytes": 9984
+  },
+  {
+   "line": 13,
+   "file": "prep07-line013.mp3",
+   "sentence_id": "tr-prep07-s13",
+   "tr": "Pazar",
+   "ar": "الأحد",
+   "bytes": 8448
+  }
+ ]
+}

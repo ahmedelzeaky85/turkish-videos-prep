@@ -1,0 +1,72 @@
+{
+ "level": "p",
+ "day": 2,
+ "count": 8,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "prep02-line001.mp3",
+   "sentence_id": "tr-prep02-s01",
+   "tr": "H h : Hava",
+   "ar": "حرف H زي كلمة جو",
+   "bytes": 6720
+  },
+  {
+   "line": 2,
+   "file": "prep02-line002.mp3",
+   "sentence_id": "tr-prep02-s02",
+   "tr": "I ı : Irmak",
+   "ar": "حرف I من غير نقطة زي كلمة نهر. وصوته بين الإي والأو من ورا الحلق",
+   "bytes": 9216
+  },
+  {
+   "line": 3,
+   "file": "prep02-line003.mp3",
+   "sentence_id": "tr-prep02-s03",
+   "tr": "İ i : İnek",
+   "ar": "حرف İ بنقطة زي كلمة بقرة",
+   "bytes": 7872
+  },
+  {
+   "line": 4,
+   "file": "prep02-line004.mp3",
+   "sentence_id": "tr-prep02-s04",
+   "tr": "J j : Jilet",
+   "ar": "حرف J زي كلمة موسى حلاقة",
+   "bytes": 8832
+  },
+  {
+   "line": 5,
+   "file": "prep02-line005.mp3",
+   "sentence_id": "tr-prep02-s05",
+   "tr": "K k : Kedi",
+   "ar": "حرف K زي كلمة قطة",
+   "bytes": 7680
+  },
+  {
+   "line": 6,
+   "file": "prep02-line006.mp3",
+   "sentence_id": "tr-prep02-s06",
+   "tr": "L l : Limon",
+   "ar": "حرف L زي كلمة ليمون",
+   "bytes": 8448
+  },
+  {
+   "line": 7,
+   "file": "prep02-line007.mp3",
+   "sentence_id": "tr-prep02-s07",
+   "tr": "M m : Masa",
+   "ar": "حرف M زي كلمة ترابيزة",
+   "bytes": 7104
+  },
+  {
+   "line": 8,
+   "file": "prep02-line008.mp3",
+   "sentence_id": "tr-prep02-s08",
+   "tr": "N n : Nar",
+   "ar": "حرف N زي كلمة رمان",
+   "bytes": 8064
+  }
+ ]
+}

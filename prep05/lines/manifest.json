@@ -1,0 +1,112 @@
+{
+ "level": "p",
+ "day": 5,
+ "count": 13,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "prep05-line001.mp3",
+   "sentence_id": "tr-prep05-s01",
+   "tr": "sıfır",
+   "ar": "صفر",
+   "bytes": 7488
+  },
+  {
+   "line": 2,
+   "file": "prep05-line002.mp3",
+   "sentence_id": "tr-prep05-s02",
+   "tr": "bir",
+   "ar": "واحد",
+   "bytes": 7296
+  },
+  {
+   "line": 3,
+   "file": "prep05-line003.mp3",
+   "sentence_id": "tr-prep05-s03",
+   "tr": "iki",
+   "ar": "اتنين",
+   "bytes": 7296
+  },
+  {
+   "line": 4,
+   "file": "prep05-line004.mp3",
+   "sentence_id": "tr-prep05-s04",
+   "tr": "üç",
+   "ar": "تلاتة",
+   "bytes": 7296
+  },
+  {
+   "line": 5,
+   "file": "prep05-line005.mp3",
+   "sentence_id": "tr-prep05-s05",
+   "tr": "dört",
+   "ar": "أربعة",
+   "bytes": 7872
+  },
+  {
+   "line": 6,
+   "file": "prep05-line006.mp3",
+   "sentence_id": "tr-prep05-s06",
+   "tr": "beş",
+   "ar": "خمسة",
+   "bytes": 7296
+  },
+  {
+   "line": 7,
+   "file": "prep05-line007.mp3",
+   "sentence_id": "tr-prep05-s07",
+   "tr": "altı",
+   "ar": "ستة",
+   "bytes": 8832
+  },
+  {
+   "line": 8,
+   "file": "prep05-line008.mp3",
+   "sentence_id": "tr-prep05-s08",
+   "tr": "yedi",
+   "ar": "سبعة",
+   "bytes": 7296
+  },
+  {
+   "line": 9,
+   "file": "prep05-line009.mp3",
+   "sentence_id": "tr-prep05-s09",
+   "tr": "sekiz",
+   "ar": "تمانية",
+   "bytes": 8832
+  },
+  {
+   "line": 10,
+   "file": "prep05-line010.mp3",
+   "sentence_id": "tr-prep05-s10",
+   "tr": "dokuz",
+   "ar": "تسعة",
+   "bytes": 8640
+  },
+  {
+   "line": 11,
+   "file": "prep05-line011.mp3",
+   "sentence_id": "tr-prep05-s11",
+   "tr": "on",
+   "ar": "عشرة",
+   "bytes": 5568
+  },
+  {
+   "line": 12,
+   "file": "prep05-line012.mp3",
+   "sentence_id": "tr-prep05-s12",
+   "tr": "on bir",
+   "ar": "حداشر",
+   "bytes": 7872
+  },
+  {
+   "line": 13,
+   "file": "prep05-line013.mp3",
+   "sentence_id": "tr-prep05-s13",
+   "tr": "on iki",
+   "ar": "اتناشر",
+   "bytes": 9024
+  }
+ ]
+}
